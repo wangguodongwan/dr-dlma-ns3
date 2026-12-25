@@ -1,0 +1,163 @@
+Passed 32 cases, 79680 aligned feedback checks
+160 pending; 10 workers; torch 2.5.1+cpu; numpy 1.26.4; 4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe
+  1/160 24.7s  a X=0 q=0.0 seed=42 T=0.9995 updates=3798
+  2/160 24.9s  a X=9 q=0.0 seed=42 T=0.9990 updates=3889
+  3/160 25.0s  a X=7 q=0.0 seed=42 T=0.9815 updates=3946
+  4/160 25.4s  a X=6 q=0.0 seed=42 T=0.9000 updates=4073
+  5/160 26.6s  a X=3 q=0.0 seed=42 T=0.9990 updates=4469
+  6/160 29.1s  a X=1 q=0.0 seed=42 T=0.9290 updates=5164
+  7/160 30.6s  a X=4 q=0.0 seed=42 T=0.9990 updates=5705
+  8/160 30.8s  a X=5 q=0.0 seed=42 T=0.9995 updates=5715
+  9/160 34.2s  a X=8 q=0.0 seed=42 T=1.0000 updates=6722
+ 10/160 35.5s  a X=2 q=0.0 seed=42 T=0.9975 updates=7294
+ 11/160 46.7s  b X=0 q=0.2 seed=42 T=0.7875 updates=3798
+ 12/160 46.7s  b X=0 q=0.1 seed=42 T=0.9015 updates=3798
+ 13/160 46.8s  b X=0 q=0.0 seed=42 T=0.9995 updates=3798
+ 14/160 47.2s  a X=10 q=0.0 seed=42 T=0.9990 updates=3891
+ 15/160 47.8s  b X=0 q=0.3 seed=42 T=0.7065 updates=3801
+ 16/160 54.0s  b X=0 q=0.5 seed=42 T=0.4980 updates=4421
+ 17/160 54.0s  b X=0 q=0.6 seed=42 T=0.5805 updates=4341
+ 18/160 56.7s  b X=0 q=0.7 seed=42 T=0.7055 updates=3867
+ 19/160 57.9s  b X=0 q=0.8 seed=42 T=0.7945 updates=3858
+ 20/160 66.5s  b X=0 q=0.4 seed=42 T=0.5960 updates=8523
+ 21/160 70.8s  b X=0 q=0.9 seed=42 T=0.9050 updates=3921
+ 22/160 71.1s  b X=0 q=1.0 seed=42 T=0.9990 updates=3891
+ 23/160 73.9s  c1 X=2 q=0.5 seed=42 T=0.4580 updates=4777
+ 24/160 77.8s  c1 X=2 q=0.9 seed=42 T=0.7515 updates=3946
+ 25/160 79.0s  c1 X=2 q=0.1 seed=42 T=0.8990 updates=6631
+ 26/160 79.7s  c2 X=1 q=0.1 seed=42 T=0.8755 updates=3843
+ 27/160 80.8s  c1 X=2 q=0.7 seed=42 T=0.6250 updates=5084
+ 28/160 81.7s  c1 X=2 q=0.3 seed=42 T=0.5805 updates=7549
+ 29/160 96.4s  a X=0 q=0.0 seed=43 T=1.0000 updates=3852
+ 30/160 97.4s  c2 X=9 q=0.1 seed=42 T=0.8755 updates=5190
+ 31/160 100.4s  a X=1 q=0.0 seed=43 T=0.9000 updates=3853
+ 32/160 102.4s  c2 X=7 q=0.1 seed=42 T=0.8755 updates=6770
+ 33/160 103.0s  c2 X=5 q=0.1 seed=42 T=0.9000 updates=8387
+ 34/160 105.4s  a X=4 q=0.0 seed=43 T=0.9995 updates=4334
+ 35/160 112.7s  a X=3 q=0.0 seed=43 T=0.9990 updates=6774
+ 36/160 117.1s  a X=2 q=0.0 seed=43 T=1.0000 updates=8287
+ 37/160 121.7s  a X=6 q=0.0 seed=43 T=0.9990 updates=3945
+ 38/160 124.9s  a X=8 q=0.0 seed=43 T=1.0000 updates=3799
+ 39/160 126.9s  a X=9 q=0.0 seed=43 T=1.0000 updates=3798
+ 40/160 127.5s  a X=10 q=0.0 seed=43 T=1.0000 updates=3798
+ 41/160 129.7s  a X=5 q=0.0 seed=43 T=0.9995 updates=10878
+ 42/160 130.2s  b X=0 q=0.0 seed=43 T=1.0000 updates=3852
+ 43/160 136.9s  c2 X=3 q=0.1 seed=42 T=0.9010 updates=20538
+ 44/160 137.5s  b X=0 q=0.1 seed=43 T=0.8990 updates=3862
+ 45/160 138.7s  a X=7 q=0.0 seed=43 T=0.9805 updates=8627
+ 46/160 141.5s  b X=0 q=0.2 seed=43 T=0.7880 updates=3918
+ 47/160 146.0s  b X=0 q=0.3 seed=43 T=0.6860 updates=4335
+ 48/160 150.0s  b X=0 q=0.6 seed=43 T=0.6015 updates=4040
+ 49/160 150.1s  b X=0 q=0.5 seed=43 T=0.5120 updates=4176
+ 50/160 152.1s  b X=0 q=0.8 seed=43 T=0.8105 updates=3799
+ 51/160 152.7s  b X=0 q=0.7 seed=43 T=0.7020 updates=4217
+ 52/160 158.5s  b X=0 q=0.9 seed=43 T=0.9120 updates=3798
+ 53/160 159.7s  b X=0 q=1.0 seed=43 T=1.0000 updates=3798
+ 54/160 162.3s  b X=0 q=0.4 seed=43 T=0.5840 updates=8647
+ 55/160 166.5s  c1 X=2 q=0.1 seed=43 T=0.7600 updates=5786
+ 56/160 168.9s  c1 X=2 q=0.5 seed=43 T=0.5050 updates=4304
+ 57/160 172.0s  c1 X=2 q=0.9 seed=43 T=0.7460 updates=3798
+ 58/160 174.0s  c1 X=2 q=0.3 seed=43 T=0.5510 updates=7488
+ 59/160 174.0s  c2 X=1 q=0.1 seed=43 T=0.8430 updates=3817
+ 60/160 180.0s  c1 X=2 q=0.7 seed=43 T=0.6185 updates=6769
+ 61/160 184.4s  c2 X=9 q=0.1 seed=43 T=0.8385 updates=3800
+ 62/160 189.7s  a X=0 q=0.0 seed=44 T=1.0000 updates=3798
+ 63/160 193.5s  a X=1 q=0.0 seed=44 T=0.9625 updates=4121
+ 64/160 199.2s  c2 X=7 q=0.1 seed=43 T=0.8345 updates=8801
+ 65/160 199.3s  a X=3 q=0.0 seed=44 T=0.9995 updates=4258
+ 66/160 199.3s  a X=4 q=0.0 seed=44 T=0.9995 updates=4205
+ 67/160 201.7s  a X=2 q=0.0 seed=44 T=0.9975 updates=5629
+ 68/160 202.2s  c2 X=5 q=0.1 seed=43 T=0.8970 updates=10041
+ 69/160 209.7s  a X=6 q=0.0 seed=44 T=1.0000 updates=4058
+ 70/160 213.0s  a X=5 q=0.0 seed=44 T=0.9995 updates=6243
+ 71/160 213.8s  a X=7 q=0.0 seed=44 T=0.9995 updates=3891
+ 72/160 217.5s  a X=8 q=0.0 seed=44 T=0.9995 updates=3932
+ 73/160 218.4s  c2 X=3 q=0.1 seed=43 T=0.7390 updates=17083
+ 74/160 222.5s  b X=0 q=0.0 seed=44 T=1.0000 updates=3798
+ 75/160 222.6s  a X=10 q=0.0 seed=44 T=0.9990 updates=3872
+ 76/160 222.7s  a X=9 q=0.0 seed=44 T=0.8990 updates=3908
+ 77/160 224.8s  b X=0 q=0.1 seed=44 T=0.8945 updates=3798
+ 78/160 225.1s  b X=0 q=0.2 seed=44 T=0.8005 updates=3798
+ 79/160 235.2s  b X=0 q=0.3 seed=44 T=0.7020 updates=4843
+ 80/160 237.2s  b X=0 q=0.4 seed=44 T=0.6150 updates=4756
+ 81/160 241.0s  b X=0 q=0.7 seed=44 T=0.6450 updates=4384
+ 82/160 243.0s  b X=0 q=0.5 seed=44 T=0.4915 updates=6466
+ 83/160 243.8s  b X=0 q=0.8 seed=44 T=0.7775 updates=3883
+ 84/160 244.2s  b X=0 q=0.9 seed=44 T=0.8905 updates=3874
+ 85/160 245.3s  b X=0 q=1.0 seed=44 T=0.9990 updates=3872
+ 86/160 246.2s  b X=0 q=0.6 seed=44 T=0.5830 updates=6257
+ 87/160 246.3s  c1 X=2 q=0.3 seed=44 T=0.5580 updates=3871
+ 88/160 256.2s  c1 X=2 q=0.1 seed=44 T=0.7890 updates=7075
+ 89/160 258.6s  c1 X=2 q=0.7 seed=44 T=0.6140 updates=3801
+ 90/160 259.9s  c1 X=2 q=0.5 seed=44 T=0.4900 updates=4910
+ 91/160 263.3s  c1 X=2 q=0.9 seed=44 T=0.7350 updates=3884
+ 92/160 265.6s  c2 X=1 q=0.1 seed=44 T=0.8235 updates=3885
+ 93/160 269.7s  a X=0 q=0.0 seed=45 T=0.9990 updates=3798
+ 94/160 275.4s  c2 X=9 q=0.1 seed=44 T=0.8575 updates=5656
+ 95/160 280.7s  a X=1 q=0.0 seed=45 T=0.8990 updates=3798
+ 96/160 284.5s  c2 X=7 q=0.1 seed=44 T=0.8305 updates=8554
+ 97/160 286.4s  a X=3 q=0.0 seed=45 T=0.9995 updates=4478
+ 98/160 290.8s  a X=5 q=0.0 seed=45 T=0.9990 updates=4186
+ 99/160 294.8s  a X=6 q=0.0 seed=45 T=1.0000 updates=4071
+100/160 299.8s  a X=7 q=0.0 seed=45 T=0.9985 updates=4133
+101/160 300.1s  a X=2 q=0.0 seed=45 T=0.9995 updates=9118
+102/160 301.8s  c2 X=3 q=0.1 seed=44 T=0.8180 updates=14455
+103/160 302.9s  a X=4 q=0.0 seed=45 T=0.8490 updates=8553
+104/160 305.9s  a X=8 q=0.0 seed=45 T=0.9990 updates=4563
+105/160 307.6s  a X=9 q=0.0 seed=45 T=0.9000 updates=3958
+106/160 309.3s  a X=10 q=0.0 seed=45 T=1.0000 updates=3926
+107/160 313.6s  b X=0 q=0.0 seed=45 T=0.9990 updates=3798
+108/160 317.7s  b X=0 q=0.1 seed=45 T=0.9030 updates=3798
+109/160 321.1s  c2 X=5 q=0.1 seed=44 T=0.7555 updates=20297
+110/160 323.2s  b X=0 q=0.3 seed=45 T=0.7150 updates=3863
+111/160 323.3s  b X=0 q=0.2 seed=45 T=0.7950 updates=3798
+112/160 328.2s  b X=0 q=0.4 seed=45 T=0.6045 updates=4869
+113/160 331.5s  b X=0 q=0.5 seed=45 T=0.5275 updates=5456
+114/160 333.8s  b X=0 q=0.8 seed=45 T=0.7915 updates=3909
+115/160 335.2s  b X=0 q=0.7 seed=45 T=0.6745 updates=4902
+116/160 338.9s  b X=0 q=0.9 seed=45 T=0.8865 updates=3940
+117/160 342.4s  b X=0 q=1.0 seed=45 T=1.0000 updates=3926
+118/160 347.5s  b X=0 q=0.6 seed=45 T=0.4900 updates=9483
+119/160 351.5s  c1 X=2 q=0.7 seed=45 T=0.5955 updates=4136
+120/160 354.1s  c1 X=2 q=0.9 seed=45 T=0.7200 updates=3995
+121/160 355.8s  c2 X=1 q=0.1 seed=45 T=0.8495 updates=3799
+122/160 358.5s  c1 X=2 q=0.5 seed=45 T=0.4540 updates=8024
+123/160 359.8s  c1 X=2 q=0.3 seed=45 T=0.5705 updates=8462
+124/160 368.4s  c1 X=2 q=0.1 seed=45 T=0.8895 updates=11788
+125/160 369.3s  c2 X=9 q=0.1 seed=45 T=0.8555 updates=4047
+126/160 373.1s  a X=0 q=0.0 seed=46 T=1.0000 updates=3909
+127/160 374.7s  c2 X=7 q=0.1 seed=45 T=0.8825 updates=7501
+128/160 376.6s  a X=1 q=0.0 seed=46 T=0.9490 updates=4292
+129/160 381.0s  a X=2 q=0.0 seed=46 T=0.8530 updates=5149
+130/160 382.4s  a X=3 q=0.0 seed=46 T=1.0000 updates=4683
+131/160 384.2s  a X=4 q=0.0 seed=46 T=0.9985 updates=4764
+132/160 386.1s  c2 X=3 q=0.1 seed=45 T=0.9015 updates=13107
+133/160 390.8s  a X=6 q=0.0 seed=46 T=0.9990 updates=3815
+134/160 391.7s  a X=5 q=0.0 seed=46 T=0.9995 updates=4317
+135/160 391.9s  c2 X=5 q=0.1 seed=45 T=0.8930 updates=14255
+136/160 394.9s  a X=7 q=0.0 seed=46 T=0.9985 updates=3802
+137/160 399.2s  a X=9 q=0.0 seed=46 T=0.8995 updates=3798
+138/160 404.2s  a X=10 q=0.0 seed=46 T=0.9995 updates=3798
+139/160 406.0s  b X=0 q=0.0 seed=46 T=1.0000 updates=3909
+140/160 407.5s  b X=0 q=0.1 seed=46 T=0.9025 updates=3902
+141/160 409.3s  b X=0 q=0.2 seed=46 T=0.8070 updates=3920
+142/160 411.0s  a X=8 q=0.0 seed=46 T=0.9990 updates=8057
+143/160 413.8s  b X=0 q=0.3 seed=46 T=0.6985 updates=3894
+144/160 415.1s  b X=0 q=0.5 seed=46 T=0.4855 updates=3928
+145/160 418.5s  b X=0 q=0.6 seed=46 T=0.5945 updates=4244
+146/160 426.9s  b X=0 q=0.8 seed=46 T=0.7785 updates=3798
+147/160 429.6s  b X=0 q=0.9 seed=46 T=0.8940 updates=3798
+148/160 431.0s  b X=0 q=0.4 seed=46 T=0.5770 updates=8801
+149/160 431.2s  b X=0 q=1.0 seed=46 T=0.9995 updates=3798
+150/160 432.9s  b X=0 q=0.7 seed=46 T=0.6985 updates=7042
+151/160 444.4s  c1 X=2 q=0.9 seed=46 T=0.7280 updates=4381
+152/160 444.6s  c1 X=2 q=0.7 seed=46 T=0.6265 updates=5791
+153/160 446.7s  c1 X=2 q=0.3 seed=46 T=0.5640 updates=7965
+154/160 449.1s  c2 X=1 q=0.1 seed=46 T=0.8130 updates=3801
+155/160 453.3s  c1 X=2 q=0.5 seed=46 T=0.4780 updates=9855
+156/160 458.3s  c2 X=9 q=0.1 seed=46 T=0.8675 updates=6563
+157/160 464.2s  c2 X=5 q=0.1 seed=46 T=0.7320 updates=10409
+158/160 469.5s  c1 X=2 q=0.1 seed=46 T=0.8435 updates=19254
+159/160 472.9s  c2 X=3 q=0.1 seed=46 T=0.8895 updates=15549
+160/160 475.5s  c2 X=7 q=0.1 seed=46 T=0.8790 updates=16993
+All simulations complete

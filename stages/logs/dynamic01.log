@@ -1,0 +1,34 @@
+channel.cpp: In function 'int open_ap(int, int)':
+channel.cpp:59:18: error: parse error in template argument list
+   59 |     channel=std::make_unique<Channel>(n,k);
+      |                  ^~~~~~~~~~~~~~~~~~~~
+channel.cpp:59:38: error: no matching function for call to 'make_unique<<expression error> >(int&, int&)'
+   59 |     channel=std::make_unique<Channel>(n,k);
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+In file included from /usr/include/c++/13/memory:78,
+                 from /home/ns3user/dqn-338/src/core/model/callback.h:31,
+                 from /home/ns3user/dqn-338/src/core/model/object-base.h:22,
+                 from /home/ns3user/dqn-338/src/core/model/object.h:25,
+                 from /home/ns3user/dqn-338/build/include/ns3/object.h:1,
+                 from /home/ns3user/dqn-338/src/aqua-sim-tg/model/aqua-sim-propagation.h:14,
+                 from /home/ns3user/dqn-338/src/aqua-sim-tg/model/aqua-sim-propagation-simple.h:13,
+                 from /home/ns3user/dqn-338/build/include/ns3/aqua-sim-propagation-simple.h:1,
+                 from channel.cpp:2:
+/usr/include/c++/13/bits/unique_ptr.h:1069:5: note: candidate: 'template<class _Tp, class ... _Args> std::__detail::__unique_ptr_t<_Tp> std::make_unique(_Args&& ...)'
+ 1069 |     make_unique(_Args&&... __args)
+      |     ^~~~~~~~~~~
+/usr/include/c++/13/bits/unique_ptr.h:1069:5: note:   template argument deduction/substitution failed:
+channel.cpp:59:38: error: template argument 1 is invalid
+   59 |     channel=std::make_unique<Channel>(n,k);
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+/usr/include/c++/13/bits/unique_ptr.h:1084:5: note: candidate: 'template<class _Tp> std::__detail::__unique_ptr_array_t<_Tp> std::make_unique(size_t)'
+ 1084 |     make_unique(size_t __num)
+      |     ^~~~~~~~~~~
+/usr/include/c++/13/bits/unique_ptr.h:1084:5: note:   candidate expects 1 argument, 2 provided
+/usr/include/c++/13/bits/unique_ptr.h:1094:5: note: candidate: 'template<class _Tp, class ... _Args> std::__detail::__invalid_make_unique_t<_Tp> std::make_unique(_Args&& ...)' (deleted)
+ 1094 |     make_unique(_Args&&...) = delete;
+      |     ^~~~~~~~~~~
+/usr/include/c++/13/bits/unique_ptr.h:1094:5: note:   template argument deduction/substitution failed:
+channel.cpp:59:38: error: template argument 1 is invalid
+   59 |     channel=std::make_unique<Channel>(n,k);
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~

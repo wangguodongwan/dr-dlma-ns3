@@ -1,0 +1,75 @@
+Passed 32 cases, 79680 aligned feedback checks
+0 pending; 12 workers; torch 2.5.1+cpu; numpy 1.26.4; fbf8d85818cc6cc1b561f555d2b52103611a5ade555cd0e403f20ee89e0134fd
+All simulations complete
+Passed 32 cases, 79680 aligned feedback checks
+68 pending; 12 workers; torch 2.5.1+cpu; numpy 1.26.4; fbf8d85818cc6cc1b561f555d2b52103611a5ade555cd0e403f20ee89e0134fd
+ 93/160 28.2s onehot a X=4 q=0.0 seed=44 T=1.0000 updates=6000
+ 94/160 28.2s onehot a X=8 q=0.0 seed=44 T=1.0000 updates=6000
+ 95/160 28.2s onehot a X=5 q=0.0 seed=44 T=1.0000 updates=6000
+ 96/160 28.7s onehot a X=7 q=0.0 seed=44 T=1.0000 updates=6000
+ 97/160 29.0s onehot b X=0 q=0.0 seed=44 T=1.0000 updates=6000
+ 98/160 30.5s onehot a X=10 q=0.0 seed=44 T=1.0000 updates=6000
+ 99/160 36.2s onehot b X=0 q=0.1 seed=44 T=0.8945 updates=6000
+100/160 37.9s onehot b X=0 q=0.3 seed=44 T=0.6335 updates=6000
+101/160 38.8s onehot b X=0 q=0.2 seed=44 T=0.8005 updates=6000
+102/160 55.0s onehot b X=0 q=0.4 seed=44 T=0.5990 updates=10201
+103/160 56.9s onehot b X=0 q=1.0 seed=44 T=1.0000 updates=6000
+104/160 61.0s onehot b X=0 q=0.9 seed=44 T=0.8905 updates=6000
+105/160 64.0s onehot b X=0 q=0.8 seed=44 T=0.7810 updates=6118
+106/160 66.4s onehot c1 X=2 q=0.7 seed=43 T=0.6130 updates=13840
+107/160 70.4s onehot b X=0 q=0.6 seed=44 T=0.5625 updates=8000
+108/160 70.8s onehot c1 X=2 q=0.1 seed=44 T=0.8930 updates=6000
+109/160 70.9s onehot b X=0 q=0.7 seed=44 T=0.6865 updates=8052
+110/160 81.5s onehot c1 X=2 q=0.5 seed=43 T=0.4650 updates=18266
+111/160 81.6s onehot a X=0 q=0.0 seed=45 T=1.0000 updates=6000
+112/160 85.4s onehot a X=2 q=0.0 seed=45 T=1.0000 updates=6000
+113/160 88.0s onehot c1 X=2 q=0.9 seed=44 T=0.7355 updates=6000
+114/160 88.6s onehot a X=3 q=0.0 seed=45 T=1.0000 updates=6000
+115/160 91.4s onehot a X=4 q=0.0 seed=45 T=1.0000 updates=6000
+116/160 95.4s onehot a X=5 q=0.0 seed=45 T=1.0000 updates=6000
+117/160 95.9s onehot a X=7 q=0.0 seed=45 T=1.0000 updates=6000
+118/160 96.0s onehot a X=8 q=0.0 seed=45 T=1.0000 updates=6000
+119/160 96.2s onehot b X=0 q=0.5 seed=44 T=0.5015 updates=15099
+120/160 103.5s onehot c1 X=2 q=0.7 seed=44 T=0.6240 updates=14370
+121/160 106.4s onehot a X=10 q=0.0 seed=45 T=1.0000 updates=6000
+122/160 106.9s onehot b X=0 q=0.0 seed=45 T=1.0000 updates=6000
+123/160 116.1s onehot b X=0 q=0.1 seed=45 T=0.9015 updates=6000
+124/160 118.6s onehot c1 X=2 q=0.5 seed=44 T=0.4790 updates=18740
+125/160 121.4s onehot b X=0 q=0.2 seed=45 T=0.7955 updates=6000
+126/160 129.2s onehot b X=0 q=0.8 seed=45 T=0.7895 updates=6000
+127/160 129.3s onehot b X=0 q=0.3 seed=45 T=0.7035 updates=8000
+128/160 130.4s onehot b X=0 q=1.0 seed=45 T=1.0000 updates=6000
+129/160 132.8s onehot b X=0 q=0.9 seed=45 T=0.8845 updates=6000
+130/160 135.5s onehot b X=0 q=0.5 seed=45 T=0.5135 updates=8000
+131/160 136.1s onehot b X=0 q=0.7 seed=45 T=0.6760 updates=8000
+132/160 140.1s onehot c1 X=2 q=0.1 seed=45 T=0.8985 updates=6174
+133/160 155.5s onehot a X=0 q=0.0 seed=46 T=1.0000 updates=6000
+134/160 156.0s onehot a X=2 q=0.0 seed=46 T=1.0000 updates=6000
+135/160 156.3s onehot c1 X=2 q=0.9 seed=45 T=0.7195 updates=6000
+136/160 157.3s onehot a X=3 q=0.0 seed=46 T=1.0000 updates=6000
+137/160 159.1s onehot a X=4 q=0.0 seed=46 T=1.0000 updates=6000
+138/160 163.1s onehot a X=5 q=0.0 seed=46 T=1.0000 updates=6000
+139/160 163.4s onehot a X=7 q=0.0 seed=46 T=1.0000 updates=6000
+140/160 167.2s onehot b X=0 q=0.4 seed=45 T=0.6135 updates=17235
+141/160 167.6s onehot a X=8 q=0.0 seed=46 T=1.0000 updates=6000
+142/160 170.1s onehot b X=0 q=0.6 seed=45 T=0.5760 updates=16353
+143/160 182.8s onehot a X=10 q=0.0 seed=46 T=1.0000 updates=6000
+144/160 184.3s onehot b X=0 q=0.0 seed=46 T=1.0000 updates=6000
+145/160 190.0s onehot b X=0 q=0.1 seed=46 T=0.9025 updates=6000
+146/160 194.8s onehot b X=0 q=0.2 seed=46 T=0.7875 updates=6000
+147/160 198.0s onehot c1 X=2 q=0.7 seed=45 T=0.5845 updates=17438
+148/160 200.0s onehot c1 X=2 q=0.5 seed=45 T=0.4555 updates=18236
+149/160 210.5s onehot b X=0 q=1.0 seed=46 T=1.0000 updates=6000
+150/160 214.7s onehot b X=0 q=0.8 seed=46 T=0.7995 updates=8000
+151/160 215.5s onehot b X=0 q=0.9 seed=46 T=0.8930 updates=6000
+152/160 216.2s onehot b X=0 q=0.3 seed=46 T=0.6985 updates=11153
+153/160 222.7s onehot c1 X=2 q=0.1 seed=46 T=0.8990 updates=6000
+154/160 226.0s onehot b X=0 q=0.7 seed=46 T=0.7015 updates=12374
+155/160 229.4s onehot c1 X=2 q=0.9 seed=46 T=0.7345 updates=6000
+156/160 231.8s onehot b X=0 q=0.4 seed=46 T=0.5465 updates=16321
+157/160 236.8s onehot b X=0 q=0.6 seed=46 T=0.5365 updates=18265
+158/160 237.9s onehot b X=0 q=0.5 seed=46 T=0.5000 updates=19988
+159/160 240.2s onehot c1 X=2 q=0.7 seed=46 T=0.6090 updates=12549
+160/160 244.4s onehot c1 X=2 q=0.5 seed=46 T=0.4740 updates=16000
+All simulations complete
+stages/p0.sh: line 8: .log: command not found

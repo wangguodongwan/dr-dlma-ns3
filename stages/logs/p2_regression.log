@@ -1,0 +1,75 @@
+Sat Dec 19 04:35:46 UTC 2026
+static_channels 2 original files unchanged
+upstream 8 original files unchanged
+{'backend': 'ns-3.38 + AquaSimSimplePropagation', 'slots_compared': 55000, 'tdma_counts': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'mismatches': 0, 'replay': 'pass', 'nimble': 'pass', 'variants': 'pass'}
+{'window': 2000, 'slots': 50000, 'seed': 42, 'tdma_used': 9, 'archive_total': 0.9995, 'original_torch_total': 0.999, 'github_ns3_total': 0.999, 'paper_ns3_total': 0.999, 'original_torch_vs_github_ns3_different_reward_slots': 0, 'x1_nimble': 0.929, 'x1_continuous': 0.9435}
+Passed 32 cases, 79680 aligned feedback checks
+Aligned with original TDMA traces: 550000
+{'platform': 'Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39', 'python': '3.12.3', 'numpy': '1.26.4', 'pytorch': '2.5.1+cpu', 'sha256': '4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe', 'seeds': (42, 43, 44, 45, 46), 'unique_points': 32, 'runs': 160, 'slots': 8000000, 'aligned_feedback_checks': 7998400, 'policies_loaded': 160, 'baseline_slots_matched': 550000, 'window': 2000, 'verified': True}
+[[2, 0.7, 1000000, 99998, 60148, 559649, 139852, 240351, 0.619797, 0.62], [2, 0.9, 1000000, 100000, 19880, 719501, 180120, 80499, 0.739381, 0.74]]
+archive: 160 validated, version 4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe
+strict: 45 validated, version c998ccd0712b2129ae09cdfa9b04911d3216ab61207ab6d0eddcfb005f1184f0
+nimble: 45 validated, version acc1072d09247b08897b43f6047258e77039062606b3ddfb7db155e74364fda8
+adam: 45 validated, version edbcd3fedb80ef9711fad021d87580934eda641ec801b943a3feb272e3bda860
+onehot: 160 validated, version b67154b8e835b43317124551f800d8e3dbc5a0b052bf12266ae7fc6c78aaada5
+period: 160 validated, version 20b9c8492b69d9cbd46e63eeef3c553cdecba6ecec5694dada99ee1f8bc18f5e
+{
+  "selected": "period",
+  "assessments": {
+    "onehot": {
+      "measurements": {
+        "a_min": 1.0,
+        "b_mae_theory": 0.009672727272727277,
+        "c1_x2_q03": 0.6742,
+        "c2_min": 0.897,
+        "c1_q07": 0.6086,
+        "c1_q09": 0.7356
+      },
+      "passed": false
+    },
+    "period": {
+      "measurements": {
+        "a_min": 1.0,
+        "b_mae_theory": 0.001927272727272717,
+        "c1_x2_q03": 0.6986,
+        "c2_min": 0.9004,
+        "c1_q07": 0.6174999999999999,
+        "c1_q09": 0.7395000000000002
+      },
+      "passed": true
+    }
+  },
+  "measurements": {
+    "a_min": 1.0,
+    "b_mae_theory": 0.001927272727272717,
+    "c1_x2_q03": 0.6986,
+    "c2_min": 0.9004,
+    "c1_q07": 0.6174999999999999,
+    "c1_q09": 0.7395000000000002
+  },
+  "passed": true,
+  "high_q_tolerance": 0.01,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "slots": 50000,
+  "window": 2000,
+  "versions": {
+    "archive": "4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe",
+    "strict": "c998ccd0712b2129ae09cdfa9b04911d3216ab61207ab6d0eddcfb005f1184f0",
+    "nimble": "acc1072d09247b08897b43f6047258e77039062606b3ddfb7db155e74364fda8",
+    "adam": "edbcd3fedb80ef9711fad021d87580934eda641ec801b943a3feb272e3bda860",
+    "onehot": "b67154b8e835b43317124551f800d8e3dbc5a0b052bf12266ae7fc6c78aaada5",
+    "period": "20b9c8492b69d9cbd46e63eeef3c553cdecba6ecec5694dada99ee1f8bc18f5e"
+  },
+  "verified_frozen_decisions": 11628,
+  "new_runs": 455,
+  "extra_pilot": 18,
+  "audited_models": 615,
+  "feedback_checks": 30743850
+}
+Passed: p2

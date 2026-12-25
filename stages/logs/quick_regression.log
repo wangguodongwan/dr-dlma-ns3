@@ -1,0 +1,10 @@
+Fri Dec 18 09:27:20 UTC 2026
+static_channels 2 original files unchanged
+upstream 8 original files unchanged
+{'backend': 'ns-3.38 + AquaSimSimplePropagation', 'slots_compared': 55000, 'tdma_counts': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'mismatches': 0, 'replay': 'pass', 'nimble': 'pass', 'variants': 'pass'}
+{'window': 2000, 'slots': 50000, 'seed': 42, 'tdma_used': 9, 'archive_total': 0.9995, 'original_torch_total': 0.999, 'github_ns3_total': 0.999, 'paper_ns3_total': 0.999, 'original_torch_vs_github_ns3_different_reward_slots': 0, 'x1_nimble': 0.929, 'x1_continuous': 0.9435}
+Passed 32 cases, 79680 aligned feedback checks
+Aligned with original TDMA traces: 550000
+{'platform': 'Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39', 'python': '3.12.3', 'numpy': '1.26.4', 'pytorch': '2.5.1+cpu', 'sha256': '4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe', 'seeds': (42, 43, 44, 45, 46), 'unique_points': 32, 'runs': 160, 'slots': 8000000, 'aligned_feedback_checks': 7998400, 'policies_loaded': 160, 'baseline_slots_matched': 550000, 'window': 2000, 'verified': True}
+[[2, 0.7, 1000000, 99998, 60148, 559649, 139852, 240351, 0.619797, 0.62], [2, 0.9, 1000000, 100000, 19880, 719501, 180120, 80499, 0.739381, 0.74]]
+Passed: quick

@@ -1,0 +1,45 @@
+scenario,variant,mechanism,start,end_exclusive,theory,last_window,segment_mean,events,beacons
+9a,onehot,nimble,0,20000,1.0,1.0,0.97775,pause@6200,
+9a,onehot,nimble,20000,35000,1.0,1.0,0.985,resume@20277 pause@24276,5->6@20277
+9a,onehot,nimble,35000,50000,1.0,0.967,0.96626667,,
+9a,onehot,continuous,0,20000,1.0,0.9945,0.9745,,
+9a,onehot,continuous,20000,35000,1.0,0.994,0.9836,,5->6@20000
+9a,onehot,continuous,35000,50000,1.0,0.993,0.9942,,
+9b,onehot,nimble,0,25000,0.8,0.8,0.75376,pause@6200 resume@7128 pause@9128 resume@14035 pause@17631,3->3@7128 3->3@14035
+9b,onehot,nimble,25000,50000,0.8,0.782,0.76432,resume@25412 pause@30799 resume@34108 pause@36108,3->2@25412 2->2@34108
+9b,onehot,continuous,0,25000,0.8,0.776,0.75216,,
+9b,onehot,continuous,25000,50000,0.8,0.7755,0.75432,,3->2@25000
+9c,onehot,nimble,0,20000,0.9,0.898,0.879,pause@6200,
+9c,onehot,nimble,20000,35000,0.46,0.4765,0.44953333,resume@20224 pause@23946 resume@26545 pause@29008 resume@33895,5->5@20224 5->5@26545 5->5@33895
+9c,onehot,nimble,35000,50000,0.56,0.553,0.542,pause@37953 resume@40288 pause@43511 resume@46565 pause@48842,5->5@40288 5->5@46565
+9c,onehot,continuous,0,20000,0.9,0.8935,0.87485,,
+9c,onehot,continuous,20000,35000,0.46,0.459,0.4418,,
+9c,onehot,continuous,35000,50000,0.56,0.545,0.53993333,,
+9d,onehot,nimble,0,20000,0.58,0.5415,0.5341,pause@6370 resume@17938 pause@19938,4->4@17938
+9d,onehot,nimble,20000,35000,0.9,0.899,0.88086667,resume@20200 pause@24300,4->4@20200
+9d,onehot,nimble,35000,50000,0.9,0.884,0.84753333,resume@35548 pause@38389 resume@38879 pause@41841,4->4@35548 4->4@38879
+9d,onehot,continuous,0,20000,0.58,0.5165,0.5234,,
+9d,onehot,continuous,20000,35000,0.9,0.8965,0.87526667,,
+9d,onehot,continuous,35000,50000,0.9,0.8815,0.86906667,,
+9a,strict,nimble,0,20000,1.0,1.0,0.96255,pause@4127 resume@5339 pause@7339 resume@8570 pause@10570 resume@14956 pause@16956,5->5@5339 5->5@8570 5->5@14956
+9a,strict,nimble,20000,35000,1.0,0.998,0.97306667,resume@20397 pause@24835,5->6@20397
+9a,strict,nimble,35000,50000,1.0,1.0,0.97266667,resume@35244 pause@37244 resume@39073 pause@41073 resume@41632 pause@43632,6->6@35244 6->6@39073 6->6@41632
+9a,strict,continuous,0,20000,1.0,0.9995,0.9746,,
+9a,strict,continuous,20000,35000,1.0,1.0,0.98086667,,5->6@20000
+9a,strict,continuous,35000,50000,1.0,0.9995,0.9964,,
+9b,strict,nimble,0,25000,0.8,0.6735,0.63804,pause@3998 resume@6926 pause@8926 resume@10100 pause@12317 resume@18642 pause@21342,3->3@6926 3->3@10100 3->3@18642
+9b,strict,nimble,25000,50000,0.8,0.6655,0.65964,resume@26499 pause@30498 resume@42562 pause@44562,3->2@26499 2->2@42562
+9b,strict,continuous,0,25000,0.8,0.6425,0.63176,,
+9b,strict,continuous,25000,50000,0.8,0.6425,0.63784,,3->2@25000
+9c,strict,nimble,0,20000,0.9,0.8555,0.79755,pause@3998 resume@4627 pause@6717 resume@7153 pause@9884 resume@10294 pause@12869,5->5@4627 5->5@7153 5->5@10294
+9c,strict,nimble,20000,35000,0.46,0.438,0.428,resume@20234 pause@23984 resume@24471 pause@26471 resume@26923 pause@28923 resume@29866 pause@31866 resume@33991,5->5@20234 5->5@24471 5->5@26923 5->5@29866 5->5@33991
+9c,strict,nimble,35000,50000,0.56,0.5625,0.555,pause@38454 resume@45272 pause@47272,5->5@45272
+9c,strict,continuous,0,20000,0.9,0.8545,0.83135,,
+9c,strict,continuous,20000,35000,0.46,0.479,0.4542,,
+9c,strict,continuous,35000,50000,0.56,0.567,0.53486667,,
+9d,strict,nimble,0,20000,0.58,0.564,0.5602,pause@4026 resume@5490 pause@7490 resume@18179,4->4@5490 4->4@18179
+9d,strict,nimble,20000,35000,0.9,0.899,0.8828,pause@20179 resume@20288 pause@24187,4->4@20288
+9d,strict,nimble,35000,50000,0.9,0.845,0.74433333,resume@35574 pause@38516 resume@40217 pause@42217 resume@46291,4->4@35574 4->4@40217 4->4@46291
+9d,strict,continuous,0,20000,0.58,0.5485,0.54525,,
+9d,strict,continuous,20000,35000,0.9,0.8985,0.89406667,,
+9d,strict,continuous,35000,50000,0.9,0.8625,0.74773333,,

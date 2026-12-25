@@ -1,0 +1,211 @@
+Passed 32 cases, 79680 aligned feedback checks
+0 pending; 12 workers; torch 2.5.1+cpu; numpy 1.26.4; fbf8d85818cc6cc1b561f555d2b52103611a5ade555cd0e403f20ee89e0134fd
+All simulations complete
+Passed 32 cases, 79680 aligned feedback checks
+0 pending; 12 workers; torch 2.5.1+cpu; numpy 1.26.4; fbf8d85818cc6cc1b561f555d2b52103611a5ade555cd0e403f20ee89e0134fd
+All simulations complete
+Passed 32 cases, 79680 aligned feedback checks
+127 pending; 12 workers; torch 2.5.1+cpu; numpy 1.26.4; fbf8d85818cc6cc1b561f555d2b52103611a5ade555cd0e403f20ee89e0134fd
+ 34/160 27.9s period a X=4 q=0.0 seed=43 T=1.0000 updates=6000
+ 35/160 28.1s period a X=6 q=0.0 seed=43 T=1.0000 updates=6000
+ 36/160 28.1s period b X=0 q=0.0 seed=43 T=1.0000 updates=6000
+ 37/160 28.2s period a X=8 q=0.0 seed=43 T=1.0000 updates=6000
+ 38/160 28.3s period a X=5 q=0.0 seed=43 T=1.0000 updates=6000
+ 39/160 28.3s period a X=7 q=0.0 seed=43 T=1.0000 updates=6000
+ 40/160 28.4s period a X=2 q=0.0 seed=43 T=1.0000 updates=6000
+ 41/160 28.6s period a X=10 q=0.0 seed=43 T=1.0000 updates=6000
+ 42/160 28.7s period a X=9 q=0.0 seed=43 T=1.0000 updates=6000
+ 43/160 28.7s period a X=3 q=0.0 seed=43 T=1.0000 updates=6000
+ 44/160 33.5s period b X=0 q=0.1 seed=43 T=0.8990 updates=6000
+ 45/160 54.6s period b X=0 q=1.0 seed=43 T=1.0000 updates=6000
+ 46/160 59.6s period b X=0 q=0.9 seed=43 T=0.9120 updates=6000
+ 47/160 61.5s period c1 X=2 q=0.1 seed=43 T=0.8990 updates=6000
+ 48/160 62.0s period b X=0 q=0.2 seed=43 T=0.7880 updates=6000
+ 49/160 62.5s period b X=0 q=0.8 seed=43 T=0.8140 updates=6000
+ 50/160 62.8s period b X=0 q=0.7 seed=43 T=0.7110 updates=6000
+ 51/160 65.8s period c1 X=2 q=0.5 seed=42 T=0.5075 updates=14263
+ 52/160 76.2s period b X=0 q=0.3 seed=43 T=0.6880 updates=10035
+ 53/160 77.5s period b X=0 q=0.4 seed=43 T=0.5890 updates=10222
+ 54/160 84.4s period b X=0 q=0.6 seed=43 T=0.6080 updates=12025
+ 55/160 93.3s period c1 X=2 q=0.9 seed=43 T=0.7470 updates=6000
+ 56/160 94.1s period c2 X=1 q=0.1 seed=43 T=0.8990 updates=6000
+ 57/160 94.5s period c2 X=3 q=0.1 seed=43 T=0.8990 updates=6000
+ 58/160 95.0s period c2 X=5 q=0.1 seed=43 T=0.8990 updates=6000
+ 59/160 97.4s period b X=0 q=0.5 seed=43 T=0.5000 updates=15792
+ 60/160 97.5s period c2 X=7 q=0.1 seed=43 T=0.8990 updates=6000
+ 61/160 101.0s period a X=0 q=0.0 seed=44 T=1.0000 updates=6000
+ 62/160 106.6s period c2 X=9 q=0.1 seed=43 T=0.8990 updates=6000
+ 63/160 107.2s period a X=1 q=0.0 seed=44 T=1.0000 updates=6000
+ 64/160 108.8s period c1 X=2 q=0.5 seed=43 T=0.5075 updates=12137
+ 65/160 116.7s period a X=2 q=0.0 seed=44 T=1.0000 updates=6000
+ 66/160 117.4s period a X=3 q=0.0 seed=44 T=1.0000 updates=6000
+ 67/160 118.0s period a X=4 q=0.0 seed=44 T=1.0000 updates=6000
+ 68/160 118.5s period a X=5 q=0.0 seed=44 T=1.0000 updates=6000
+ 69/160 121.1s period a X=7 q=0.0 seed=44 T=1.0000 updates=6000
+ 70/160 121.1s period a X=6 q=0.0 seed=44 T=1.0000 updates=6000
+ 71/160 124.6s period a X=8 q=0.0 seed=44 T=1.0000 updates=6000
+ 72/160 129.8s period a X=9 q=0.0 seed=44 T=1.0000 updates=6000
+ 73/160 131.1s period a X=10 q=0.0 seed=44 T=1.0000 updates=6000
+ 74/160 132.5s period b X=0 q=0.0 seed=44 T=1.0000 updates=6000
+ 75/160 142.0s period c1 X=2 q=0.7 seed=43 T=0.6175 updates=20292
+ 76/160 146.1s period b X=0 q=0.1 seed=44 T=0.8945 updates=6000
+ 77/160 149.4s period b X=0 q=0.2 seed=44 T=0.8005 updates=6000
+ 78/160 150.4s period b X=0 q=0.3 seed=44 T=0.7065 updates=6000
+ 79/160 156.8s period b X=0 q=0.7 seed=44 T=0.6880 updates=6000
+ 80/160 156.8s period b X=0 q=1.0 seed=44 T=1.0000 updates=6000
+ 81/160 157.9s period c1 X=2 q=0.3 seed=43 T=0.6650 updates=32430
+ 82/160 160.2s period b X=0 q=0.9 seed=44 T=0.8915 updates=6000
+ 83/160 161.7s period b X=0 q=0.8 seed=44 T=0.7885 updates=6000
+ 84/160 169.8s period b X=0 q=0.5 seed=44 T=0.5065 updates=10994
+ 85/160 173.2s period c1 X=2 q=0.1 seed=44 T=0.8945 updates=6000
+ 86/160 176.8s period b X=0 q=0.6 seed=44 T=0.5895 updates=13042
+ 87/160 177.7s period c1 X=2 q=0.3 seed=44 T=0.7065 updates=6113
+ 88/160 178.3s period b X=0 q=0.4 seed=44 T=0.6090 updates=14291
+ 89/160 187.0s period c1 X=2 q=0.9 seed=44 T=0.7375 updates=6000
+ 90/160 187.2s period c2 X=1 q=0.1 seed=44 T=0.8945 updates=6000
+ 91/160 188.4s period c2 X=3 q=0.1 seed=44 T=0.8945 updates=6000
+ 92/160 190.6s period c2 X=5 q=0.1 seed=44 T=0.8945 updates=6000
+ 93/160 192.0s period c2 X=7 q=0.1 seed=44 T=0.8945 updates=6000
+ 94/160 196.6s period a X=0 q=0.0 seed=45 T=1.0000 updates=6000
+ 95/160 200.0s period a X=1 q=0.0 seed=45 T=1.0000 updates=6000
+ 96/160 200.2s period c2 X=9 q=0.1 seed=44 T=0.8945 updates=6000
+ 97/160 200.9s period a X=2 q=0.0 seed=45 T=1.0000 updates=6000
+ 98/160 201.6s period a X=3 q=0.0 seed=45 T=1.0000 updates=6000
+ 99/160 211.0s period a X=4 q=0.0 seed=45 T=1.0000 updates=6000
+100/160 211.1s period a X=5 q=0.0 seed=45 T=1.0000 updates=6000
+101/160 212.5s period a X=6 q=0.0 seed=45 T=1.0000 updates=6000
+102/160 214.9s period a X=7 q=0.0 seed=45 T=1.0000 updates=6000
+103/160 216.3s period a X=8 q=0.0 seed=45 T=1.0000 updates=6000
+104/160 220.9s period a X=9 q=0.0 seed=45 T=1.0000 updates=6000
+105/160 223.4s period c1 X=2 q=0.7 seed=44 T=0.6245 updates=18363
+106/160 224.2s period a X=10 q=0.0 seed=45 T=1.0000 updates=6000
+107/160 224.5s period b X=0 q=0.0 seed=45 T=1.0000 updates=6000
+108/160 229.4s period c1 X=2 q=0.5 seed=44 T=0.5045 updates=20422
+109/160 230.4s period b X=0 q=0.1 seed=45 T=0.9040 updates=6000
+110/160 234.5s period b X=0 q=0.2 seed=45 T=0.7980 updates=6000
+111/160 243.3s period b X=0 q=0.3 seed=45 T=0.7155 updates=6000
+112/160 248.0s period b X=0 q=1.0 seed=45 T=1.0000 updates=6000
+113/160 248.3s period b X=0 q=0.7 seed=45 T=0.6790 updates=6000
+114/160 251.8s period b X=0 q=0.9 seed=45 T=0.8870 updates=6000
+115/160 253.0s period b X=0 q=0.8 seed=45 T=0.7925 updates=6000
+116/160 254.0s period b X=0 q=0.6 seed=45 T=0.5715 updates=8096
+117/160 255.1s period c1 X=2 q=0.1 seed=45 T=0.9040 updates=6000
+118/160 259.6s period b X=0 q=0.4 seed=45 T=0.5910 updates=10815
+119/160 261.2s period c1 X=2 q=0.3 seed=45 T=0.7150 updates=6000
+120/160 269.0s period b X=0 q=0.5 seed=45 T=0.5265 updates=13165
+121/160 270.0s period c1 X=2 q=0.7 seed=45 T=0.5880 updates=7118
+122/160 274.2s period c1 X=2 q=0.9 seed=45 T=0.7235 updates=6000
+123/160 279.2s period c2 X=3 q=0.1 seed=45 T=0.9040 updates=6000
+124/160 279.2s period c2 X=1 q=0.1 seed=45 T=0.9040 updates=6000
+125/160 279.5s period a X=0 q=0.0 seed=46 T=1.0000 updates=6000
+126/160 283.3s period c2 X=5 q=0.1 seed=45 T=0.9040 updates=6000
+127/160 284.1s period a X=1 q=0.0 seed=46 T=1.0000 updates=6000
+128/160 284.8s period c2 X=7 q=0.1 seed=45 T=0.9040 updates=6000
+129/160 285.7s period a X=2 q=0.0 seed=46 T=1.0000 updates=6000
+130/160 286.0s period c2 X=9 q=0.1 seed=45 T=0.9040 updates=6000
+131/160 295.7s period a X=3 q=0.0 seed=46 T=1.0000 updates=6000
+132/160 297.0s period a X=4 q=0.0 seed=46 T=1.0000 updates=6000
+133/160 302.2s period a X=5 q=0.0 seed=46 T=1.0000 updates=6000
+134/160 307.5s period a X=6 q=0.0 seed=46 T=1.0000 updates=6000
+135/160 308.1s period a X=8 q=0.0 seed=46 T=1.0000 updates=6000
+136/160 308.4s period a X=7 q=0.0 seed=46 T=1.0000 updates=6000
+137/160 311.3s period c1 X=2 q=0.5 seed=45 T=0.4495 updates=19105
+138/160 311.7s period a X=9 q=0.0 seed=46 T=1.0000 updates=6000
+139/160 313.0s period a X=10 q=0.0 seed=46 T=1.0000 updates=6000
+140/160 313.6s period b X=0 q=0.0 seed=46 T=1.0000 updates=6000
+141/160 319.5s period b X=0 q=0.1 seed=46 T=0.9025 updates=6000
+142/160 330.5s period b X=0 q=0.2 seed=46 T=0.8075 updates=8000
+143/160 336.4s period b X=0 q=1.0 seed=46 T=1.0000 updates=6000
+144/160 340.7s period b X=0 q=0.6 seed=46 T=0.6005 updates=6000
+145/160 340.7s period b X=0 q=0.9 seed=46 T=0.8945 updates=6000
+146/160 344.6s period b X=0 q=0.3 seed=46 T=0.7005 updates=10000
+147/160 344.6s period c1 X=2 q=0.1 seed=46 T=0.9025 updates=6000
+148/160 345.7s period b X=0 q=0.4 seed=46 T=0.6085 updates=10000
+149/160 355.7s period b X=0 q=0.8 seed=46 T=0.8080 updates=10204
+150/160 358.9s period b X=0 q=0.5 seed=46 T=0.4970 updates=12917
+151/160 361.4s period b X=0 q=0.7 seed=46 T=0.7045 updates=12292
+152/160 361.7s period c1 X=2 q=0.7 seed=46 T=0.6325 updates=6000
+153/160 364.9s period c1 X=2 q=0.9 seed=46 T=0.7375 updates=6000
+154/160 367.8s period c2 X=3 q=0.1 seed=46 T=0.9025 updates=6000
+155/160 368.1s period c2 X=1 q=0.1 seed=46 T=0.9025 updates=6000
+156/160 370.2s period c2 X=5 q=0.1 seed=46 T=0.9025 updates=6000
+157/160 370.3s period c2 X=7 q=0.1 seed=46 T=0.9025 updates=6000
+158/160 371.0s period c2 X=9 q=0.1 seed=46 T=0.9025 updates=6000
+159/160 382.3s period c1 X=2 q=0.5 seed=46 T=0.4910 updates=20748
+160/160 390.4s period c1 X=2 q=0.3 seed=46 T=0.7005 updates=27518
+All simulations complete
+Sat Dec 19 04:05:12 UTC 2026
+static_channels 2 original files unchanged
+upstream 8 original files unchanged
+{'backend': 'ns-3.38 + AquaSimSimplePropagation', 'slots_compared': 55000, 'tdma_counts': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'mismatches': 0, 'replay': 'pass', 'nimble': 'pass', 'variants': 'pass'}
+{'window': 2000, 'slots': 50000, 'seed': 42, 'tdma_used': 9, 'archive_total': 0.9995, 'original_torch_total': 0.999, 'github_ns3_total': 0.999, 'paper_ns3_total': 0.999, 'original_torch_vs_github_ns3_different_reward_slots': 0, 'x1_nimble': 0.929, 'x1_continuous': 0.9435}
+Passed 32 cases, 79680 aligned feedback checks
+Aligned with original TDMA traces: 550000
+{'platform': 'Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39', 'python': '3.12.3', 'numpy': '1.26.4', 'pytorch': '2.5.1+cpu', 'sha256': '4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe', 'seeds': (42, 43, 44, 45, 46), 'unique_points': 32, 'runs': 160, 'slots': 8000000, 'aligned_feedback_checks': 7998400, 'policies_loaded': 160, 'baseline_slots_matched': 550000, 'window': 2000, 'verified': True}
+[[2, 0.7, 1000000, 99998, 60148, 559649, 139852, 240351, 0.619797, 0.62], [2, 0.9, 1000000, 100000, 19880, 719501, 180120, 80499, 0.739381, 0.74]]
+archive: 160 validated, version 4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe
+strict: 45 validated, version c998ccd0712b2129ae09cdfa9b04911d3216ab61207ab6d0eddcfb005f1184f0
+nimble: 45 validated, version acc1072d09247b08897b43f6047258e77039062606b3ddfb7db155e74364fda8
+adam: 45 validated, version edbcd3fedb80ef9711fad021d87580934eda641ec801b943a3feb272e3bda860
+onehot: 160 validated, version b67154b8e835b43317124551f800d8e3dbc5a0b052bf12266ae7fc6c78aaada5
+period: 160 validated, version 20b9c8492b69d9cbd46e63eeef3c553cdecba6ecec5694dada99ee1f8bc18f5e
+{
+  "selected": "period",
+  "assessments": {
+    "onehot": {
+      "measurements": {
+        "a_min": 1.0,
+        "b_mae_theory": 0.009672727272727277,
+        "c1_x2_q03": 0.6742,
+        "c2_min": 0.897,
+        "c1_q07": 0.6086,
+        "c1_q09": 0.7356
+      },
+      "passed": false
+    },
+    "period": {
+      "measurements": {
+        "a_min": 1.0,
+        "b_mae_theory": 0.001927272727272717,
+        "c1_x2_q03": 0.6986,
+        "c2_min": 0.9004,
+        "c1_q07": 0.6174999999999999,
+        "c1_q09": 0.7395000000000002
+      },
+      "passed": true
+    }
+  },
+  "measurements": {
+    "a_min": 1.0,
+    "b_mae_theory": 0.001927272727272717,
+    "c1_x2_q03": 0.6986,
+    "c2_min": 0.9004,
+    "c1_q07": 0.6174999999999999,
+    "c1_q09": 0.7395000000000002
+  },
+  "passed": true,
+  "high_q_tolerance": 0.01,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "slots": 50000,
+  "window": 2000,
+  "versions": {
+    "archive": "4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe",
+    "strict": "c998ccd0712b2129ae09cdfa9b04911d3216ab61207ab6d0eddcfb005f1184f0",
+    "nimble": "acc1072d09247b08897b43f6047258e77039062606b3ddfb7db155e74364fda8",
+    "adam": "edbcd3fedb80ef9711fad021d87580934eda641ec801b943a3feb272e3bda860",
+    "onehot": "b67154b8e835b43317124551f800d8e3dbc5a0b052bf12266ae7fc6c78aaada5",
+    "period": "20b9c8492b69d9cbd46e63eeef3c553cdecba6ecec5694dada99ee1f8bc18f5e"
+  },
+  "verified_frozen_decisions": 11628,
+  "new_runs": 455,
+  "extra_pilot": 18,
+  "audited_models": 615,
+  "feedback_checks": 30743850
+}
+Passed: p0

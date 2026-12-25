@@ -1,0 +1,13 @@
+{
+  "window": 2000,
+  "slots": 50000,
+  "seed": 42,
+  "tdma_used": 9,
+  "archive_total": 0.9995,
+  "original_torch_total": 0.999,
+  "github_ns3_total": 0.999,
+  "paper_ns3_total": 0.999,
+  "original_torch_vs_github_ns3_different_reward_slots": 0,
+  "x1_nimble": 0.929,
+  "x1_continuous": 0.9435
+}

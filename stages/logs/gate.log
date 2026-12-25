@@ -1,0 +1,35 @@
+Passed 32 cases, 79680 aligned feedback checks
+160 pending; 12 workers; torch 2.5.1+cpu; numpy 1.26.4; fbf8d85818cc6cc1b561f555d2b52103611a5ade555cd0e403f20ee89e0134fd
+  1/160 40.6s period a X=4 q=0.0 seed=42 T=1.0000 updates=6000
+  2/160 41.4s period a X=6 q=0.0 seed=42 T=1.0000 updates=6000
+  3/160 42.3s period a X=8 q=0.0 seed=42 T=1.0000 updates=6000
+  4/160 42.5s period a X=3 q=0.0 seed=42 T=1.0000 updates=6000
+  5/160 42.8s period a X=9 q=0.0 seed=42 T=1.0000 updates=6000
+  6/160 42.9s period b X=0 q=0.0 seed=42 T=1.0000 updates=6000
+  7/160 43.2s period a X=5 q=0.0 seed=42 T=1.0000 updates=6000
+  8/160 43.4s period a X=0 q=0.0 seed=42 T=1.0000 updates=6000
+  9/160 43.6s period a X=2 q=0.0 seed=42 T=1.0000 updates=6000
+ 10/160 43.7s period a X=10 q=0.0 seed=42 T=1.0000 updates=6000
+ 11/160 43.9s period a X=7 q=0.0 seed=42 T=1.0000 updates=6000
+ 12/160 44.4s period a X=1 q=0.0 seed=42 T=1.0000 updates=6000
+ 13/160 88.1s period b X=0 q=1.0 seed=42 T=1.0000 updates=6000
+ 14/160 89.2s period b X=0 q=0.1 seed=42 T=0.9020 updates=6000
+ 15/160 96.0s period b X=0 q=0.9 seed=42 T=0.9060 updates=6000
+ 16/160 102.4s period c1 X=2 q=0.1 seed=42 T=0.9020 updates=6000
+ 17/160 102.7s period b X=0 q=0.8 seed=42 T=0.8035 updates=6000
+ 18/160 103.1s period c1 X=2 q=0.3 seed=42 T=0.7060 updates=6000
+ 19/160 108.8s period b X=0 q=0.3 seed=42 T=0.7070 updates=8000
+ 20/160 117.9s period b X=0 q=0.2 seed=42 T=0.8015 updates=8169
+ 21/160 138.6s period b X=0 q=0.7 seed=42 T=0.7060 updates=10000
+ 22/160 157.0s period b X=0 q=0.6 seed=42 T=0.6050 updates=12007
+ 23/160 159.8s period c1 X=2 q=0.7 seed=42 T=0.6250 updates=6000
+ 24/160 163.5s period c1 X=2 q=0.9 seed=42 T=0.7520 updates=6000
+ 25/160 168.6s period c2 X=1 q=0.1 seed=42 T=0.9020 updates=6000
+ 26/160 169.8s period c2 X=3 q=0.1 seed=42 T=0.9020 updates=6000
+ 27/160 172.5s period c2 X=5 q=0.1 seed=42 T=0.9020 updates=6000
+ 28/160 178.9s period c2 X=7 q=0.1 seed=42 T=0.9020 updates=6000
+ 29/160 181.5s period a X=0 q=0.0 seed=43 T=1.0000 updates=6000
+ 30/160 189.3s period c2 X=9 q=0.1 seed=42 T=0.9020 updates=6000
+ 31/160 193.5s period b X=0 q=0.5 seed=42 T=0.4990 updates=19128
+ 32/160 195.4s period b X=0 q=0.4 seed=42 T=0.6030 updates=20404
+ 33/160 200.0s period a X=1 q=0.0 seed=43 T=1.0000 updates=6000

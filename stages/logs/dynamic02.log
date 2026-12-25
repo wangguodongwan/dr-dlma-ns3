@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/ns-3.38/scratch/dr-dlma/stages/p2/dynamic.py", line 13, in <module>
+    execute(tasks(),8)
+  File "/workspace/ns-3.38/scratch/dr-dlma/stages/p2/engine.py", line 195, in execute
+    check()
+  File "/workspace/ns-3.38/scratch/dr-dlma/stages/p2/engine.py", line 186, in check
+    validate(d,tx,*values.T,k)
+  File "/workspace/ns-3.38/scratch/dr-dlma/stages/p2/engine.py", line 84, in validate
+    assert np.array_equal(m,mask) and np.array_equal(hits,count)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

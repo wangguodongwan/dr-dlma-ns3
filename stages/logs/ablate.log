@@ -1,0 +1,183 @@
+Passed 32 cases, 79680 aligned feedback checks
+180 pending; 12 workers; torch 2.5.1+cpu; numpy 1.26.4; fbf8d85818cc6cc1b561f555d2b52103611a5ade555cd0e403f20ee89e0134fd
+  1/180 19.3s strict a X=9 q=0.0 seed=42 T=0.9990 updates=3889
+  2/180 29.2s adam a X=9 q=0.0 seed=42 T=1.0000 updates=6002
+  3/180 29.5s adam a X=6 q=0.0 seed=42 T=1.0000 updates=6000
+  4/180 29.6s onehot a X=1 q=0.0 seed=42 T=1.0000 updates=6000
+  5/180 29.6s onehot a X=9 q=0.0 seed=42 T=1.0000 updates=6000
+  6/180 30.4s adam a X=1 q=0.0 seed=42 T=0.9670 updates=6141
+  7/180 32.5s strict a X=1 q=0.0 seed=42 T=0.9495 updates=6061
+  8/180 33.4s onehot a X=6 q=0.0 seed=42 T=1.0000 updates=6000
+  9/180 35.9s nimble a X=9 q=0.0 seed=42 T=1.0000 updates=6000
+ 10/180 36.1s nimble a X=6 q=0.0 seed=42 T=1.0000 updates=6000
+ 11/180 38.4s strict a X=6 q=0.0 seed=42 T=0.9995 updates=7291
+ 12/180 41.7s nimble a X=1 q=0.0 seed=42 T=0.9000 updates=8002
+ 13/180 73.5s onehot c2 X=1 q=0.1 seed=42 T=0.9005 updates=6000
+ 14/180 74.5s adam c2 X=1 q=0.1 seed=42 T=0.8230 updates=6000
+ 15/180 82.4s strict c2 X=1 q=0.1 seed=42 T=0.8690 updates=8082
+ 16/180 82.8s onehot c2 X=3 q=0.1 seed=42 T=0.9005 updates=6000
+ 17/180 100.6s strict c1 X=2 q=0.3 seed=42 T=0.5475 updates=14320
+ 18/180 114.0s nimble c1 X=2 q=0.3 seed=42 T=0.5600 updates=14473
+ 19/180 118.2s onehot c1 X=2 q=0.3 seed=42 T=0.6855 updates=16842
+ 20/180 120.8s onehot c2 X=5 q=0.1 seed=42 T=0.9015 updates=6000
+ 21/180 122.4s nimble c2 X=3 q=0.1 seed=42 T=0.9010 updates=15693
+ 22/180 128.9s adam c2 X=3 q=0.1 seed=42 T=0.9015 updates=18529
+ 23/180 132.2s adam c1 X=2 q=0.3 seed=42 T=0.5525 updates=20871
+ 24/180 139.7s adam c2 X=5 q=0.1 seed=42 T=0.8940 updates=10478
+ 25/180 140.6s strict c2 X=5 q=0.1 seed=42 T=0.8835 updates=12264
+ 26/180 158.9s onehot c2 X=7 q=0.1 seed=42 T=0.9015 updates=6000
+ 27/180 160.3s strict a X=1 q=0.0 seed=43 T=0.9000 updates=3853
+ 28/180 163.0s adam c2 X=7 q=0.1 seed=42 T=0.8875 updates=7642
+ 29/180 171.8s adam c2 X=9 q=0.1 seed=42 T=0.8205 updates=6000
+ 30/180 177.2s strict c2 X=3 q=0.1 seed=42 T=0.9020 updates=28433
+ 31/180 178.1s onehot c2 X=9 q=0.1 seed=42 T=0.9020 updates=6000
+ 32/180 182.9s nimble c2 X=1 q=0.1 seed=42 T=0.8130 updates=29908
+ 33/180 189.6s adam a X=1 q=0.0 seed=43 T=0.9600 updates=6000
+ 34/180 189.7s nimble a X=1 q=0.0 seed=43 T=0.9000 updates=6000
+ 35/180 191.3s strict c2 X=9 q=0.1 seed=42 T=0.8470 updates=11962
+ 36/180 192.7s onehot a X=1 q=0.0 seed=43 T=1.0000 updates=6000
+ 37/180 193.5s strict a X=6 q=0.0 seed=43 T=0.9990 updates=3945
+ 38/180 194.1s nimble c2 X=7 q=0.1 seed=42 T=0.8255 updates=14705
+ 39/180 200.0s nimble c2 X=5 q=0.1 seed=42 T=0.9010 updates=24967
+ 40/180 207.7s adam a X=6 q=0.0 seed=43 T=1.0000 updates=6000
+ 41/180 209.6s strict a X=9 q=0.0 seed=43 T=1.0000 updates=3798
+ 42/180 212.4s strict c2 X=7 q=0.1 seed=42 T=0.8710 updates=22617
+ 43/180 213.0s onehot a X=6 q=0.0 seed=43 T=1.0000 updates=6000
+ 44/180 218.3s nimble a X=6 q=0.0 seed=43 T=1.0000 updates=8000
+ 45/180 221.2s nimble a X=9 q=0.0 seed=43 T=0.9000 updates=6172
+ 46/180 221.6s adam a X=9 q=0.0 seed=43 T=1.0000 updates=6000
+ 47/180 222.2s onehot a X=9 q=0.0 seed=43 T=1.0000 updates=6000
+ 48/180 229.3s nimble c2 X=9 q=0.1 seed=42 T=0.8375 updates=19486
+ 49/180 259.7s onehot c2 X=1 q=0.1 seed=43 T=0.8960 updates=6000
+ 50/180 272.1s onehot c2 X=3 q=0.1 seed=43 T=0.8960 updates=6000
+ 51/180 281.5s onehot c1 X=2 q=0.3 seed=43 T=0.6645 updates=12000
+ 52/180 286.4s strict c1 X=2 q=0.3 seed=43 T=0.5345 updates=15458
+ 53/180 286.9s nimble c2 X=1 q=0.1 seed=43 T=0.8875 updates=12186
+ 54/180 290.5s adam c2 X=1 q=0.1 seed=43 T=0.8905 updates=13854
+ 55/180 296.2s strict c2 X=1 q=0.1 seed=43 T=0.8140 updates=14732
+ 56/180 297.0s nimble c1 X=2 q=0.3 seed=43 T=0.5375 updates=18451
+ 57/180 297.4s adam c2 X=3 q=0.1 seed=43 T=0.8990 updates=13884
+ 58/180 311.8s strict c2 X=3 q=0.1 seed=43 T=0.8750 updates=16057
+ 59/180 327.2s onehot c2 X=5 q=0.1 seed=43 T=0.8995 updates=6000
+ 60/180 328.9s nimble c2 X=5 q=0.1 seed=43 T=0.8805 updates=8916
+ 61/180 330.0s adam c1 X=2 q=0.3 seed=43 T=0.5290 updates=25582
+ 62/180 340.5s onehot c2 X=7 q=0.1 seed=43 T=0.8985 updates=6000
+ 63/180 346.0s adam c2 X=5 q=0.1 seed=43 T=0.8920 updates=10200
+ 64/180 347.0s adam c2 X=7 q=0.1 seed=43 T=0.8840 updates=8015
+ 65/180 351.8s strict c2 X=9 q=0.1 seed=43 T=0.8755 updates=7798
+ 66/180 358.4s strict c2 X=5 q=0.1 seed=43 T=0.8980 updates=17128
+ 67/180 367.3s nimble c2 X=3 q=0.1 seed=43 T=0.8985 updates=24626
+ 68/180 371.4s adam c2 X=9 q=0.1 seed=43 T=0.8070 updates=6000
+ 69/180 373.1s nimble a X=1 q=0.0 seed=44 T=1.0000 updates=6000
+ 70/180 375.3s onehot c2 X=9 q=0.1 seed=43 T=0.8980 updates=6000
+ 71/180 376.8s strict a X=6 q=0.0 seed=44 T=1.0000 updates=4058
+ 72/180 377.1s adam a X=1 q=0.0 seed=44 T=0.9500 updates=6000
+ 73/180 377.8s onehot a X=1 q=0.0 seed=44 T=1.0000 updates=6000
+ 74/180 389.8s nimble a X=6 q=0.0 seed=44 T=1.0000 updates=6000
+ 75/180 395.9s strict c2 X=7 q=0.1 seed=43 T=0.8045 updates=20131
+ 76/180 396.4s nimble c2 X=9 q=0.1 seed=43 T=0.8975 updates=14946
+ 77/180 396.9s strict a X=9 q=0.0 seed=44 T=0.8990 updates=3908
+ 78/180 400.0s adam a X=6 q=0.0 seed=44 T=1.0000 updates=6000
+ 79/180 400.2s strict a X=1 q=0.0 seed=44 T=0.9335 updates=12950
+ 80/180 402.6s onehot a X=6 q=0.0 seed=44 T=1.0000 updates=6000
+ 81/180 408.2s adam a X=9 q=0.0 seed=44 T=1.0000 updates=6077
+ 82/180 409.3s onehot a X=9 q=0.0 seed=44 T=1.0000 updates=6000
+ 83/180 410.3s nimble a X=9 q=0.0 seed=44 T=0.9000 updates=6000
+ 84/180 424.5s nimble c2 X=7 q=0.1 seed=43 T=0.8805 updates=25080
+ 85/180 439.3s strict c2 X=1 q=0.1 seed=44 T=0.8445 updates=5883
+ 86/180 440.7s adam c2 X=1 q=0.1 seed=44 T=0.8210 updates=6000
+ 87/180 442.5s onehot c2 X=1 q=0.1 seed=44 T=0.8930 updates=6000
+ 88/180 447.7s strict c1 X=2 q=0.3 seed=44 T=0.5450 updates=12357
+ 89/180 458.6s nimble c1 X=2 q=0.3 seed=44 T=0.5500 updates=12518
+ 90/180 461.8s onehot c2 X=3 q=0.1 seed=44 T=0.8925 updates=6000
+ 91/180 468.6s adam c1 X=2 q=0.3 seed=44 T=0.5765 updates=13919
+ 92/180 475.5s adam c2 X=3 q=0.1 seed=44 T=0.8950 updates=11940
+ 93/180 483.9s onehot c1 X=2 q=0.3 seed=44 T=0.6635 updates=17437
+ 94/180 484.4s onehot c2 X=5 q=0.1 seed=44 T=0.8925 updates=6000
+ 95/180 499.4s adam c2 X=5 q=0.1 seed=44 T=0.8880 updates=11320
+ 96/180 509.1s nimble c2 X=1 q=0.1 seed=44 T=0.8505 updates=20703
+ 97/180 509.5s nimble c2 X=3 q=0.1 seed=44 T=0.8525 updates=19222
+ 98/180 512.8s nimble c2 X=5 q=0.1 seed=44 T=0.8895 updates=14153
+ 99/180 516.0s onehot c2 X=7 q=0.1 seed=44 T=0.8945 updates=6000
+100/180 526.3s adam c2 X=7 q=0.1 seed=44 T=0.8645 updates=10767
+101/180 537.0s strict a X=1 q=0.0 seed=45 T=0.8990 updates=3798
+102/180 542.9s adam c2 X=9 q=0.1 seed=44 T=0.8265 updates=6000
+103/180 547.0s nimble a X=1 q=0.0 seed=45 T=0.9000 updates=6000
+104/180 550.3s strict c2 X=3 q=0.1 seed=44 T=0.8940 updates=28705
+105/180 552.1s adam a X=1 q=0.0 seed=45 T=0.9665 updates=6000
+106/180 555.5s strict c2 X=7 q=0.1 seed=44 T=0.8225 updates=18601
+107/180 558.6s onehot a X=1 q=0.0 seed=45 T=1.0000 updates=6000
+108/180 559.1s nimble c2 X=7 q=0.1 seed=44 T=0.8930 updates=18540
+109/180 561.2s onehot c2 X=9 q=0.1 seed=44 T=0.8930 updates=6000
+110/180 562.2s strict c2 X=5 q=0.1 seed=44 T=0.8925 updates=24080
+111/180 574.5s strict c2 X=9 q=0.1 seed=44 T=0.8845 updates=16007
+112/180 580.5s adam a X=6 q=0.0 seed=45 T=1.0000 updates=6156
+113/180 583.2s nimble c2 X=9 q=0.1 seed=44 T=0.8490 updates=17631
+114/180 583.3s strict a X=9 q=0.0 seed=45 T=0.9000 updates=3958
+115/180 584.0s onehot a X=6 q=0.0 seed=45 T=1.0000 updates=6000
+116/180 584.4s nimble a X=6 q=0.0 seed=45 T=1.0000 updates=7352
+117/180 590.7s nimble a X=9 q=0.0 seed=45 T=0.9000 updates=6000
+118/180 591.0s adam a X=9 q=0.0 seed=45 T=1.0000 updates=6000
+119/180 592.1s onehot a X=9 q=0.0 seed=45 T=1.0000 updates=6000
+120/180 597.7s strict a X=6 q=0.0 seed=45 T=0.9990 updates=9521
+121/180 621.8s adam c2 X=1 q=0.1 seed=45 T=0.8435 updates=6188
+122/180 622.1s onehot c2 X=1 q=0.1 seed=45 T=0.8955 updates=6205
+123/180 625.8s nimble c2 X=1 q=0.1 seed=45 T=0.8480 updates=6602
+124/180 633.9s onehot c2 X=3 q=0.1 seed=45 T=0.9040 updates=6188
+125/180 642.6s adam c1 X=2 q=0.3 seed=45 T=0.5585 updates=12817
+126/180 647.9s strict c2 X=1 q=0.1 seed=45 T=0.8910 updates=11629
+127/180 651.2s nimble c1 X=2 q=0.3 seed=45 T=0.5650 updates=17051
+128/180 658.3s strict c1 X=2 q=0.3 seed=45 T=0.5790 updates=18214
+129/180 659.3s adam c2 X=3 q=0.1 seed=45 T=0.8985 updates=13871
+130/180 669.9s adam c2 X=5 q=0.1 seed=45 T=0.8900 updates=8031
+131/180 670.1s onehot c2 X=5 q=0.1 seed=45 T=0.9030 updates=6000
+132/180 671.4s onehot c1 X=2 q=0.3 seed=45 T=0.6925 updates=18488
+133/180 693.1s onehot c2 X=7 q=0.1 seed=45 T=0.8975 updates=6000
+134/180 702.5s strict c2 X=7 q=0.1 seed=45 T=0.9010 updates=11875
+135/180 703.3s strict c2 X=9 q=0.1 seed=45 T=0.8495 updates=7925
+136/180 704.0s nimble c2 X=3 q=0.1 seed=45 T=0.8115 updates=24468
+137/180 707.7s onehot c2 X=9 q=0.1 seed=45 T=0.9035 updates=6179
+138/180 709.0s adam c2 X=9 q=0.1 seed=45 T=0.8515 updates=6825
+139/180 714.2s strict c2 X=3 q=0.1 seed=45 T=0.9015 updates=26889
+140/180 723.4s strict a X=1 q=0.0 seed=46 T=0.9430 updates=6291
+141/180 728.0s nimble c2 X=7 q=0.1 seed=45 T=0.9035 updates=16392
+142/180 735.8s nimble c2 X=5 q=0.1 seed=45 T=0.8890 updates=22979
+143/180 735.9s onehot a X=1 q=0.0 seed=46 T=1.0000 updates=6000
+144/180 737.2s adam a X=1 q=0.0 seed=46 T=1.0000 updates=6614
+145/180 742.9s nimble a X=6 q=0.0 seed=46 T=1.0000 updates=6000
+146/180 743.6s strict c2 X=5 q=0.1 seed=45 T=0.7005 updates=24679
+147/180 753.6s adam a X=6 q=0.0 seed=46 T=1.0000 updates=6000
+148/180 759.2s strict a X=9 q=0.0 seed=46 T=0.8995 updates=3798
+149/180 762.9s nimble a X=1 q=0.0 seed=46 T=1.0000 updates=10000
+150/180 766.9s adam c2 X=7 q=0.1 seed=45 T=0.8730 updates=22681
+151/180 767.3s nimble c2 X=9 q=0.1 seed=45 T=0.9015 updates=16202
+152/180 769.5s onehot a X=6 q=0.0 seed=46 T=1.0000 updates=6000
+153/180 774.5s strict a X=6 q=0.0 seed=46 T=0.9995 updates=9464
+154/180 778.6s onehot a X=9 q=0.0 seed=46 T=1.0000 updates=6000
+155/180 780.1s adam a X=9 q=0.0 seed=46 T=1.0000 updates=6000
+156/180 780.9s nimble a X=9 q=0.0 seed=46 T=0.9000 updates=6000
+157/180 820.7s onehot c2 X=1 q=0.1 seed=46 T=0.9000 updates=6000
+158/180 832.5s onehot c2 X=3 q=0.1 seed=46 T=0.9015 updates=6000
+159/180 834.0s strict c2 X=1 q=0.1 seed=46 T=0.8865 updates=8432
+160/180 845.2s adam c2 X=3 q=0.1 seed=46 T=0.8985 updates=9055
+161/180 859.1s onehot c1 X=2 q=0.3 seed=46 T=0.6650 updates=15167
+162/180 861.2s nimble c1 X=2 q=0.3 seed=46 T=0.5710 updates=17100
+163/180 872.2s nimble c2 X=1 q=0.1 seed=46 T=0.8985 updates=15188
+164/180 878.7s adam c2 X=1 q=0.1 seed=46 T=0.8955 updates=17782
+165/180 884.9s adam c1 X=2 q=0.3 seed=46 T=0.5295 updates=20243
+166/180 889.9s strict c1 X=2 q=0.3 seed=46 T=0.5780 updates=22508
+167/180 890.5s adam c2 X=5 q=0.1 seed=46 T=0.9000 updates=7852
+168/180 891.2s onehot c2 X=5 q=0.1 seed=46 T=0.9005 updates=6000
+169/180 905.7s strict c2 X=5 q=0.1 seed=46 T=0.8965 updates=12822
+170/180 923.4s onehot c2 X=7 q=0.1 seed=46 T=0.8945 updates=6000
+171/180 925.8s nimble c2 X=3 q=0.1 seed=46 T=0.8940 updates=22705
+172/180 933.9s onehot c2 X=9 q=0.1 seed=46 T=0.9015 updates=6000
+173/180 937.9s strict c2 X=3 q=0.1 seed=46 T=0.8970 updates=24523
+174/180 938.5s strict c2 X=7 q=0.1 seed=46 T=0.8800 updates=12565
+175/180 940.9s adam c2 X=7 q=0.1 seed=46 T=0.9015 updates=11532
+176/180 941.7s adam c2 X=9 q=0.1 seed=46 T=0.8440 updates=8000
+177/180 942.9s nimble c2 X=9 q=0.1 seed=46 T=0.8885 updates=8000
+178/180 944.8s nimble c2 X=7 q=0.1 seed=46 T=0.8695 updates=14314
+179/180 979.0s strict c2 X=9 q=0.1 seed=46 T=0.7730 updates=20678
+180/180 1000.1s nimble c2 X=5 q=0.1 seed=46 T=0.8850 updates=37709
+All simulations complete

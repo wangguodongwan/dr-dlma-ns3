@@ -1,0 +1,3 @@
+AP tests passed: 9000 slots including simultaneous arrivals, movement and delayed feedback
+('7', 'strict', 'nimble', 42, 0.998, [6279, 6280, 6281, 6282], 138.72, [])
+('7', 'onehot', 'nimble', 42, 0.468, [13616, 13617, 13618, 13619], 227.24, [[8591, 0, 2, 2, 'resume'], [8592, 1, 4, 4, 'resume'], [8593, 2, 6, 6, 'resume'], [8594, 3, 8, 8, 'resume'], [11881, 0, 2, 2, 'resume'], [11882, 1, 4, 4, 'resume'], [11883, 2, 6, 6, 'resume'], [11884, 3, 8, 8, 'resume'], [19144, 0, 2, 2, 'resume'], [19145, 1, 4, 4, 'resume'], [19146, 2, 6, 6, 'resume'], [19147, 3, 8, 8, 'resume']])

@@ -1,0 +1,13 @@
+{'variant': 'archive', 'panel': 'c1', 'X': 2, 'q': 0.3, 'mean': 0.5648, 'sd': 0.011361117902741776, 'updates': 7067.0}
+{'variant': 'strict', 'panel': 'c1', 'X': 2, 'q': 0.3, 'mean': 0.5567999999999999, 'sd': 0.0204040437168714, 'updates': 16571.4}
+{'variant': 'nimble', 'panel': 'c1', 'X': 2, 'q': 0.3, 'mean': 0.5567, 'sd': 0.013207952150125303, 'updates': 15918.6}
+{'variant': 'adam', 'panel': 'c1', 'X': 2, 'q': 0.3, 'mean': 0.5492, 'sd': 0.020241047403728892, 'updates': 18686.4}
+{'variant': 'onehot', 'panel': 'a', 'X': 1, 'q': 0.0, 'mean': 1.0, 'sd': 0.0, 'updates': 6000.0}
+{'variant': 'onehot', 'panel': 'a', 'X': 6, 'q': 0.0, 'mean': 1.0, 'sd': 0.0, 'updates': 6000.0}
+{'variant': 'onehot', 'panel': 'a', 'X': 9, 'q': 0.0, 'mean': 1.0, 'sd': 0.0, 'updates': 6000.0}
+{'variant': 'onehot', 'panel': 'c1', 'X': 2, 'q': 0.3, 'mean': 0.6742, 'sd': 0.013745908482162977, 'updates': 15986.8}
+{'variant': 'onehot', 'panel': 'c2', 'X': 1, 'q': 0.1, 'mean': 0.897, 'sd': 0.0031819805153394582, 'updates': 6041.0}
+{'variant': 'onehot', 'panel': 'c2', 'X': 3, 'q': 0.1, 'mean': 0.8989, 'sd': 0.004601630145937426, 'updates': 6037.6}
+{'variant': 'onehot', 'panel': 'c2', 'X': 5, 'q': 0.1, 'mean': 0.8994, 'sd': 0.004068169121361614, 'updates': 6000.0}
+{'variant': 'onehot', 'panel': 'c2', 'X': 7, 'q': 0.1, 'mean': 0.8972999999999999, 'sd': 0.0029495762407505278, 'updates': 6000.0}
+{'variant': 'onehot', 'panel': 'c2', 'X': 9, 'q': 0.1, 'mean': 0.8995999999999998, 'sd': 0.004204164601915566, 'updates': 6035.8}

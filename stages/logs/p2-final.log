@@ -1,0 +1,183 @@
+AP tests passed: 9000 slots including simultaneous arrivals, movement and delayed feedback
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9b/onehot/nimble/ecc16ccd568bb592
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9a/onehot/continuous/d725644d069161b7
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9a/onehot/nimble/730ee8de12a14297
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9b/onehot/continuous/9e610a1f254907e0
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9c/onehot/continuous/d37fe3dc9e84f4ef
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9d/onehot/nimble/a5f6c93461996f38
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9d/onehot/continuous/a0ac772feca0fdb8
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9c/onehot/nimble/abf546315600cb30
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9a/strict/nimble/2dfc2dd06814f008
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9a/strict/continuous/ddd93f670d55d370
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9b/strict/continuous/fb0b4cf6fdc3777e
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9b/strict/nimble/86c41be04d2b5911
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9c/strict/continuous/767caa4be5e67339
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9c/strict/nimble/c3f863ed07b252b4
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9d/strict/nimble/1e0ef0a0188278a9
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/9d/strict/continuous/37f11bdfc536570a
+Passed Fig. 9/10: 16 runs; 800000 AP slots and local feedback checks
+strict 9a 0.5913 0.5861
+strict 9b 0.6645 0.6166
+strict 9c 0.4496 0.3145
+strict 9d 0.5909 0.4486
+onehot 9a 0.7996 0.7636
+onehot 9b 0.6189 0.5643
+onehot 9c 0.5634 0.5073
+onehot 9d 0.6371 0.5727
+AP tests passed: 9000 slots including simultaneous arrivals, movement and delayed feedback
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-1/period/nimble/9ba6f4c2d57eeee3
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-2/onehot/nimble/caf423b9702df031
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-1/onehot/nimble/f859232bb789d1de
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-1/strict/nimble/0ccca019f2a857e7
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-1/onehot/nimble/a56dbb43b6af0349
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-2/strict/nimble/59f76492526bae49
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-1/period/nimble/8eaa219def96158c
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-1/strict/nimble/67c746eb2c65881f
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-3/strict/nimble/d1caafd2e2762431
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-3/onehot/nimble/e25c3df04a3440e4
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-2/onehot/nimble/9744084532e44231
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-3/period/nimble/a84a7bbd09d12b12
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-2/strict/nimble/f594ca513ad9aff5
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-2/period/nimble/fb4f7b167df2c90b
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-2/period/nimble/e6cd2f62be6b335f
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-3/strict/nimble/42e3054bd397a458
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-3/period/nimble/faf7d524bb43ab4b
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-3/onehot/nimble/e388a77bf22004e4
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-4/strict/nimble/40c0f8b6a9c82fa1
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-4/period/nimble/aee0e784b771c157
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-4/onehot/nimble/2d0aaec755a91536
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8a-4/onehot/nimble/3d2453d645f83f19
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-4/strict/nimble/d15328a6bf5e34b2
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/8b-4/period/nimble/6914f672c84ba34d
+8 8a-1 strict 1.0 1.0 12330
+8 8a-1 onehot 1.0 1.0 6000
+8 8a-1 period 1.0 1.0 6000
+8 8b-1 strict 0.5225 0.54 20882
+8 8b-1 onehot 0.5105 0.54 27007
+8 8b-1 period 0.5165 0.54 20763
+8 8a-2 strict 1.0 1.0 8112
+8 8a-2 onehot 1.0 1.0 6000
+8 8a-2 period 1.0 1.0 6000
+8 8b-2 strict 0.546 0.54 24149
+8 8b-2 onehot 0.482 0.54 26252
+8 8b-2 period 0.541 0.54 9832
+8 8a-3 strict 0.899 1.0 6082
+8 8a-3 onehot 1.0 1.0 6000
+8 8a-3 period 1.0 1.0 6000
+8 8b-3 strict 0.5115 0.54 23698
+8 8b-3 onehot 0.51 0.54 20928
+8 8b-3 period 0.5375 0.54 17101
+8 8a-4 strict 0.9985 1.0 5804
+8 8a-4 onehot 1.0 1.0 6000
+8 8a-4 period 1.0 1.0 6000
+8 8b-4 strict 0.497 0.54 17388
+8 8b-4 onehot 0.493 0.54 15604
+8 8b-4 period 0.5225 0.54 18146
+Passed 24 models of the network, 1200000 AP slots, 1200000 local feedback checks
+AP tests passed: 9000 slots including simultaneous arrivals, movement and delayed feedback
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/6/strict/nimble/81c37efd79e3ccf2
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/6/period/nimble/beb2cdbd0813ac0c
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/6/onehot/nimble/84522e2e232dea41
+6 6 strict 0.1275 0.4800000000000001 221160
+6 6 onehot 0.0515 0.4800000000000001 221011
+6 6 period 0.447 0.4800000000000001 200227
+Passed 3 models of the network, 150000 AP slots, 750000 local feedback checks
+AP tests passed: 9000 slots including simultaneous arrivals, movement and delayed feedback
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/7/strict/nimble/a90c98106fba9cad
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/7/period/nimble/5ea2b59d4b4e9bb3
+reuse /workspace/ns-3.38/scratch/dr-dlma/stages/p2/runs/7/onehot/nimble/dfab2ae81169110f
+Fig. 7 passed: 150000 DR network slots, 600000 agent observations, 300000 handshake slots
+strict-paper  0.998 0.96984
+one-hot  0.468 0.43638
+period (12k)  1.0 0.96782
+Slotted FAMA model 2 0.05 0.04972
+Slotted FAMA model 4 0.0465 0.04634
+Slotted FAMA model 8 0.039 0.03904
+DOTS model 2 0.218 0.21706
+DOTS model 4 0.2035 0.20488
+DOTS model 8 0.181 0.18528
+{'figure': '6', 'variant': 'strict', 'first': 48000, 'last': 49999, 'total': 0.1275, 'successes': 255, 'idle': 41, 'collisions': 1704, 'dr_successes': 171, 'dr_served': 5, 'jain_dr': 0.45472358292512244, 'attempts_by_agent': '395 368 690 1229 509', 'lost_by_agent': '386 365 651 1124 494', 'success_by_agent': '9 3 39 105 15'}
+{'figure': '6', 'variant': 'onehot', 'first': 48000, 'last': 49999, 'total': 0.0515, 'successes': 103, 'idle': 16, 'collisions': 1881, 'dr_successes': 61, 'dr_served': 5, 'jain_dr': 0.8912574850299401, 'attempts_by_agent': '849 1009 883 1007 841', 'lost_by_agent': '839 990 870 1001 828', 'success_by_agent': '10 19 13 6 13'}
+{'figure': '6', 'variant': 'period', 'first': 48000, 'last': 49999, 'total': 0.447, 'successes': 894, 'idle': 355, 'collisions': 751, 'dr_successes': 22, 'dr_served': 5, 'jain_dr': 0.8491228070175438, 'attempts_by_agent': '41 32 20 32 22', 'lost_by_agent': '38 28 18 26 15', 'success_by_agent': '3 4 2 6 7'}
+{'figure': '7', 'variant': 'strict', 'first': 48000, 'last': 49999, 'total': 0.998, 'successes': 1996, 'idle': 1, 'collisions': 3, 'dr_successes': 1996, 'dr_served': 1, 'jain_dr': 0.25, 'attempts_by_agent': '3 0 0 1999', 'lost_by_agent': '3 0 0 3', 'success_by_agent': '0 0 0 1996'}
+{'figure': '7', 'variant': 'onehot', 'first': 48000, 'last': 49999, 'total': 0.468, 'successes': 936, 'idle': 423, 'collisions': 641, 'dr_successes': 936, 'dr_served': 4, 'jain_dr': 0.6047079221862075, 'attempts_by_agent': '414 540 1100 272', 'lost_by_agent': '283 366 544 197', 'success_by_agent': '131 174 556 75'}
+{'figure': '7', 'variant': 'period', 'first': 48000, 'last': 49999, 'total': 1.0, 'successes': 2000, 'idle': 0, 'collisions': 0, 'dr_successes': 2000, 'dr_served': 1, 'jain_dr': 0.25, 'attempts_by_agent': '0 2000 0 0', 'lost_by_agent': '0 0 0 0', 'success_by_agent': '0 2000 0 0'}
+Sat Dec 19 04:35:46 UTC 2026
+static_channels 2 original files unchanged
+upstream 8 original files unchanged
+{'backend': 'ns-3.38 + AquaSimSimplePropagation', 'slots_compared': 55000, 'tdma_counts': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'mismatches': 0, 'replay': 'pass', 'nimble': 'pass', 'variants': 'pass'}
+{'window': 2000, 'slots': 50000, 'seed': 42, 'tdma_used': 9, 'archive_total': 0.9995, 'original_torch_total': 0.999, 'github_ns3_total': 0.999, 'paper_ns3_total': 0.999, 'original_torch_vs_github_ns3_different_reward_slots': 0, 'x1_nimble': 0.929, 'x1_continuous': 0.9435}
+Passed 32 cases, 79680 aligned feedback checks
+Aligned with original TDMA traces: 550000
+{'platform': 'Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39', 'python': '3.12.3', 'numpy': '1.26.4', 'pytorch': '2.5.1+cpu', 'sha256': '4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe', 'seeds': (42, 43, 44, 45, 46), 'unique_points': 32, 'runs': 160, 'slots': 8000000, 'aligned_feedback_checks': 7998400, 'policies_loaded': 160, 'baseline_slots_matched': 550000, 'window': 2000, 'verified': True}
+[[2, 0.7, 1000000, 99998, 60148, 559649, 139852, 240351, 0.619797, 0.62], [2, 0.9, 1000000, 100000, 19880, 719501, 180120, 80499, 0.739381, 0.74]]
+archive: 160 validated, version 4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe
+strict: 45 validated, version c998ccd0712b2129ae09cdfa9b04911d3216ab61207ab6d0eddcfb005f1184f0
+nimble: 45 validated, version acc1072d09247b08897b43f6047258e77039062606b3ddfb7db155e74364fda8
+adam: 45 validated, version edbcd3fedb80ef9711fad021d87580934eda641ec801b943a3feb272e3bda860
+onehot: 160 validated, version b67154b8e835b43317124551f800d8e3dbc5a0b052bf12266ae7fc6c78aaada5
+period: 160 validated, version 20b9c8492b69d9cbd46e63eeef3c553cdecba6ecec5694dada99ee1f8bc18f5e
+{
+  "selected": "period",
+  "assessments": {
+    "onehot": {
+      "measurements": {
+        "a_min": 1.0,
+        "b_mae_theory": 0.009672727272727277,
+        "c1_x2_q03": 0.6742,
+        "c2_min": 0.897,
+        "c1_q07": 0.6086,
+        "c1_q09": 0.7356
+      },
+      "passed": false
+    },
+    "period": {
+      "measurements": {
+        "a_min": 1.0,
+        "b_mae_theory": 0.001927272727272717,
+        "c1_x2_q03": 0.6986,
+        "c2_min": 0.9004,
+        "c1_q07": 0.6174999999999999,
+        "c1_q09": 0.7395000000000002
+      },
+      "passed": true
+    }
+  },
+  "measurements": {
+    "a_min": 1.0,
+    "b_mae_theory": 0.001927272727272717,
+    "c1_x2_q03": 0.6986,
+    "c2_min": 0.9004,
+    "c1_q07": 0.6174999999999999,
+    "c1_q09": 0.7395000000000002
+  },
+  "passed": true,
+  "high_q_tolerance": 0.01,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "slots": 50000,
+  "window": 2000,
+  "versions": {
+    "archive": "4afe68c25bd22220aa85fdd551320cb519a88e3d25ac656a966fa085d6d624fe",
+    "strict": "c998ccd0712b2129ae09cdfa9b04911d3216ab61207ab6d0eddcfb005f1184f0",
+    "nimble": "acc1072d09247b08897b43f6047258e77039062606b3ddfb7db155e74364fda8",
+    "adam": "edbcd3fedb80ef9711fad021d87580934eda641ec801b943a3feb272e3bda860",
+    "onehot": "b67154b8e835b43317124551f800d8e3dbc5a0b052bf12266ae7fc6c78aaada5",
+    "period": "20b9c8492b69d9cbd46e63eeef3c553cdecba6ecec5694dada99ee1f8bc18f5e"
+  },
+  "verified_frozen_decisions": 11628,
+  "new_runs": 455,
+  "extra_pilot": 18,
+  "audited_models": 615,
+  "feedback_checks": 30743850
+}
+Passed: p2
+stages/results/comparison.csv: OK
+stages/results/ablation.csv: OK
+stages/results/errors.csv: OK
+stages/results/runs.csv: OK

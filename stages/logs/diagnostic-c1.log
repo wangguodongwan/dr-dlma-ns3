@@ -1,0 +1,8 @@
+archive 3 {'total': 0.5648, 'same_trace_optimal_policy': 0.7032, 'extra_tx_tdma': 287.0, 'wrong_free_actions': 160.8, 'policy_regret': 0.13261, 'updates': 7067.0}
+archive 5 {'total': 0.477, 'same_trace_optimal_policy': 0.494, 'extra_tx_tdma': 53.0, 'wrong_free_actions': 0.0, 'policy_regret': 0.01325, 'updates': 6374.0}
+archive 7 {'total': 0.6159, 'same_trace_optimal_policy': 0.6199, 'extra_tx_tdma': 6.0, 'wrong_free_actions': 13.6, 'policy_regret': 0.00362, 'updates': 5116.2}
+archive 9 {'total': 0.7361, 'same_trace_optimal_policy': 0.7395, 'extra_tx_tdma': 47.4, 'wrong_free_actions': 5.0, 'policy_regret': 0.00437, 'updates': 4000.8}
+onehot 3 {'total': 0.6742, 'same_trace_optimal_policy': 0.7032, 'extra_tx_tdma': 26.4, 'wrong_free_actions': 107.6, 'policy_regret': 0.03076, 'updates': 15986.8}
+onehot 5 {'total': 0.4735, 'same_trace_optimal_policy': 0.494, 'extra_tx_tdma': 119.2, 'wrong_free_actions': 0.0, 'policy_regret': 0.0298, 'updates': 17988.2}
+onehot 7 {'total': 0.6086, 'same_trace_optimal_policy': 0.6199, 'extra_tx_tdma': 15.2, 'wrong_free_actions': 46.8, 'policy_regret': 0.01164, 'updates': 13265.2}
+onehot 9 {'total': 0.7356, 'same_trace_optimal_policy': 0.7395, 'extra_tx_tdma': 60.0, 'wrong_free_actions': 3.6, 'policy_regret': 0.00444, 'updates': 6000.0}

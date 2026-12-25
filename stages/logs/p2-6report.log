@@ -1,0 +1,3 @@
+6 6 strict 0.1275 0.4800000000000001 221160
+6 6 onehot 0.0515 0.4800000000000001 221011
+Passed 2 models of the network, 100000 AP slots, 500000 local feedback checks

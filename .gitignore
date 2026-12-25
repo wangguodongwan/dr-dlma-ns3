@@ -1,0 +1,24 @@
+# Build artifacts & Python cache
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.so
+
+# Temporary files & logs
+tmp/
+*.exit
+
+# Third-party upstream repository (clone via README instructions)
+upstream/
+
+# Heavy per-run traces & checkpoints (keep lightweight aggregated results & figures)
+results/*/
+fig5/build/
+fig5/runs/
+fig5/results/*_trace.csv
+stages/runs/
+stages/root/improved/
+stages/root/strict-paper/
+stages/p2/build/
+stages/p2/runs/

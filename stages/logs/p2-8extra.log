@@ -1,0 +1,34 @@
+AP tests passed: 9000 slots including simultaneous arrivals, movement and delayed feedback
+('8a-1', 'period', 'nimble', 42, 1.0, [6000], 23.98, [])
+('8a-3', 'period', 'nimble', 42, 1.0, [6000], 24.11, [])
+('8a-2', 'period', 'nimble', 42, 1.0, [6000], 24.18, [])
+('8b-2', 'period', 'nimble', 42, 0.541, [9832], 44.86, [[43393, 0, 10, 10, 'resume'], [48773, 0, 10, 10, 'resume']])
+('8a-4', 'period', 'nimble', 42, 1.0, [6000], 24.15, [])
+('8b-3', 'period', 'nimble', 42, 0.5375, [17101], 66.4, [[25389, 0, 10, 10, 'resume'], [32281, 0, 10, 10, 'resume'], [37258, 0, 10, 10, 'resume'], [42237, 0, 10, 10, 'resume'], [47971, 0, 10, 10, 'resume']])
+('8b-1', 'period', 'nimble', 42, 0.5165, [20763], 75.78, [[8290, 0, 10, 10, 'resume'], [11139, 0, 10, 10, 'resume'], [13909, 0, 10, 10, 'resume'], [20080, 0, 10, 10, 'resume'], [22862, 0, 10, 10, 'resume'], [26787, 0, 10, 10, 'resume'], [42040, 0, 10, 10, 'resume'], [49236, 0, 10, 10, 'resume']])
+('8b-4', 'period', 'nimble', 42, 0.5225, [18146], 64.83, [[8712, 0, 6, 6, 'resume'], [11597, 0, 6, 6, 'resume'], [14170, 0, 6, 6, 'resume'], [20841, 0, 6, 6, 'resume'], [35021, 0, 6, 6, 'resume'], [42898, 0, 6, 6, 'resume']])
+8 8a-1 strict 1.0 1.0 12330
+8 8a-1 onehot 1.0 1.0 6000
+8 8a-1 period 1.0 1.0 6000
+8 8b-1 strict 0.5225 0.54 20882
+8 8b-1 onehot 0.5105 0.54 27007
+8 8b-1 period 0.5165 0.54 20763
+8 8a-2 strict 1.0 1.0 8112
+8 8a-2 onehot 1.0 1.0 6000
+8 8a-2 period 1.0 1.0 6000
+8 8b-2 strict 0.546 0.54 24149
+8 8b-2 onehot 0.482 0.54 26252
+8 8b-2 period 0.541 0.54 9832
+8 8a-3 strict 0.899 1.0 6082
+8 8a-3 onehot 1.0 1.0 6000
+8 8a-3 period 1.0 1.0 6000
+8 8b-3 strict 0.5115 0.54 23698
+8 8b-3 onehot 0.51 0.54 20928
+8 8b-3 period 0.5375 0.54 17101
+8 8a-4 strict 0.9985 1.0 5804
+8 8a-4 onehot 1.0 1.0 6000
+8 8a-4 period 1.0 1.0 6000
+8 8b-4 strict 0.497 0.54 17388
+8 8b-4 onehot 0.493 0.54 15604
+8 8b-4 period 0.5225 0.54 18146
+Passed 24 models of the network, 1200000 AP slots, 1200000 local feedback checks
